@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <url>
+    <loc>https://nitrmarket.xyz/</loc>
+    <lastmod>2025-06-22</lastmod>
+    <priority>1.00</priority>
+  </url>
+
+  <url>
+    <loc>https://nitrmarket.xyz/login</loc>
+    <lastmod>2025-06-22</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://nitrmarket.xyz/signup</loc>
+    <lastmod>2025-06-22</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://nitrmarket.xyz/marketplace</loc>
+    <lastmod>2025-06-22</lastmod>
+    <priority>0.90</priority>
+  </url>
+
+  <url>
+    <loc>https://nitrmarket.xyz/post</loc>
+    <lastmod>2025-06-22</lastmod>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://nitrmarket.xyz/profile</loc>
+    <lastmod>2025-06-22</lastmod>
+    <priority>0.70</priority>
+  </url>
+
+  <url>
+    <loc>https://nitrmarket.xyz/about</loc>
+    <lastmod>2025-06-22</lastmod>
+    <priority>0.60</priority>
+  </url>
+
+  <url>
+    <loc>https://nitrmarket.xyz/contact</loc>
+    <lastmod>2025-06-22</lastmod>
+    <priority>0.60</priority>
+  </url>
+
+  <url>
+    <loc>https://nitrmarket.xyz/terms</loc>
+    <lastmod>2025-06-22</lastmod>
+    <priority>0.50</priority>
+  </url>
+
+  <!-- Example dynamic product route -->
+  <url>
+    <loc>https://nitrmarket.xyz/product/12345</loc>
+    <lastmod>2025-06-22</lastmod>
+    <priority>0.90</priority>
+  </url>
+
+</urlset>

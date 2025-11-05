@@ -1,0 +1,69 @@
+
+project_id = "ymuooigcoflgazmetgxh"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "storage", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+port = 54322
+
+[db.pooler]
+enabled = false
+port = 54329
+pool_mode = "transaction"
+default_pool_size = 20
+max_client_conn = 100
+
+[realtime]
+enabled = true
+port = 54323
+tenant_id = "realtime-dev"
+encryption_key = "supabase_realtime_dev"
+secure_channels = true
+
+[studio]
+enabled = true
+port = 54324
+open_browser = false
+api_url = "http://127.0.0.1:54321"
+
+[inbucket]
+enabled = true
+port = 54325
+only_local = true
+
+[storage]
+enabled = true
+port = 54326
+file_size_limit = "50MiB"
+image_transformation = { enabled = true }
+
+[auth]
+enabled = true
+port = 54327
+site_url = "http://127.0.0.1:3000"
+additional_redirect_urls = ["https://127.0.0.1:3000"]
+jwt_expiry = 3600
+refresh_token_rotation_enabled = true
+security_update_password_require_reauthentication = true
+external_email_providers = []
+external_sms_providers = []
+
+[auth.email]
+enable_signup = true
+double_confirm_changes = true
+enable_confirmations = false
+
+[auth.sms]
+enable_signup = false
+max_frequency = "5m"
+
+[functions.signup-guard]
+verify_jwt = false
+
+[edge_runtime]
+policy = "per_worker"
